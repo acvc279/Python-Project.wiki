@@ -1,10 +1,10 @@
 Team: 04
 ##  TITLE: OBJECT DETECTION USING RETINANET
 ### TEAM MEMBERS
-China Venkat Chowdary Arikatla (Team Lead)
-Venkata Rahul Torlikonda
-Ahmed Alanazi
-Rasheed Alhazmi
+China Venkat Chowdary Arikatla(Lead) - vapnc@umsystem.edu
+Venkata Rahul Torlikonda - vtkn2@umsystem.edu
+Ahmed Alanazi - aha85b@umsystem.edu
+Rasheed Alhazmi - rkac74@umsystem.edu
 Keywords – Retina Net Algorithm, Object Detection, Python, Deep Learning. 
 ### Introduction
 Now a days, there are a number of disabled people, specifically, partial vision around the world needs help through using available technology. Partial vision occurs when a human unable to see normally or partial loss of vision. In [1] stated that, most of partial vision people have come across embarrassing moments in between societies due to their lack of vision. And this loss is making their daily life harder than normal human beings. In this project, the aim is to use available technologies to create and develop a way to help them with detecting some objects throughout their daily activities. Machine Learning is the approach of this project.
