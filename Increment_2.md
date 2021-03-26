@@ -9,15 +9,18 @@ To brief, The ResNet is used to construct the bottom-up pathway. It is made up o
 To be noted that the resolution of the semantic information will restores by doing top-down pathway and with the help of lateral connections we can get a precise information of an object.
 •	Classification subnetwork: It predicts that the object is being present at spatial location for anchor box, object box.
 •	Regression subnetwork: It regresses the offset for each ground-truth object's bounding boxes from the anchor boxes.
-pic1
+
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/1.PNG)
 
 ### Brief about Resnet50
 Resnet is a residual network which is a one of the type of Neural network that was introduced in the year of 2015 which was first used in the paper of “Deep residual learning for image recognition” and then it was a huge success.
 Resnet network inspired by VGG-19 which uses 34 layer and also the short-cut connection is added. Those short-cut connections convert it into residual network. When we solve the complex problems, in deep neural network we add more layers to improve accuracy but after the threshold limit crosses they is no increase in accuracy and found the performance degrade for adding more layers on the top of the network. Here we can see the difference between the plain deep neural network and Resnet below:
-pic2
+
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/2.PNG)
 
 Input: At first, we are going to give video frame or image.
-pic3
+
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/3.jpg)
 
 ImageAI:
 It is a Computer vision library. To perform Video or Image Object Detection and Extraction, ImageAI provides a set of classes and functions that are both efficient and simple to use.
@@ -37,13 +40,17 @@ Accepts the string which is in Execution path to the model file
  
 From the path model must be loaded through this function which specified the above functioncall
  
-pic4
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/4.PNG)
+
 From the above code here is the output which prints the path.
 
 That's the function that detects objects after the model has been loaded. It can be used multiple times to find objects in a variety of frames.
 Predicting bound box and object class:
-pic5
+
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/5.png)
 
 output: 
 Here is the output which detects the objects with bounding boxes and also gives the detects object with probability and the box points.
-pic6 and 7
+
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/6.png)
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/increment2/7.png)
