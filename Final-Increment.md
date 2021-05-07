@@ -13,23 +13,31 @@ The dataset is about object detection. Fruits are in the dataset which we consid
 In previous increment we use pretrained coco dataset and also we detect object by using opencv. But in these increment we extracted a fruits dataset from kaggle and we implement without using opencv. Instead of opencv we used pygame to take an image from camera to detect the object.
 
 ### Important code snippets from the project
-* * Processing the training data
-* pic1
-* * Processing the testing data
-* pic2
-* * Visualizing the training data
-* pic3
+* Imported all the required libraries
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/0.PNG)
+* Processing the training data
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/1.PNG)
+* Processing the testing data
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/2.PNG)
+* Visualizing the training data
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/3.PNG)
 * Creating a Sequential model
-* pic4
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/4.PNG)
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/summary.PNG)
+* Train the model using fit function
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/fit.PNG)
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/epochs.PNG)
 * Plot of accuracy and loss
-* pic5 and pic6
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/5.PNG)
 * Testing prediction
-* pic7
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/7.PNG)
 * Loading the image from camera
-* pic8
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/8.PNG)
 * Input:
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/input.PNG)
 * Output:
-
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/outpred.PNG)
+* ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/project/output.PNG)
 ### Work sharing/Module sharing between teammates
 China Venkat Chowdary Arikatla: Processing the train and test detase. Implement pygame for prediction
 Venkata Rahul Tolikonda: Extracted the dataset  from kaggle. Implemented the convelution  neural network model on it.
